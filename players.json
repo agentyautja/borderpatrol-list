@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-11-28T09:30:02Z",
- "count": 284,
+ "updated": "2026-11-28T16:22:14Z",
+ "count": 285,
  "players": [
   {
    "username": "avynchius",
@@ -1626,6 +1626,12 @@
   {
    "username": "GOK_standofvanyapro",
    "roblox_id": 10970906002,
+   "status": "Ally",
+   "clan": null
+  },
+  {
+   "username": "hatlesscone2680",
+   "roblox_id": 687102500,
    "status": "Ally",
    "clan": null
   },
