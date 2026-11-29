@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-11-29T01:21:26Z",
- "count": 288,
+ "updated": "2026-11-29T01:25:27Z",
+ "count": 289,
  "players": [
   {
    "username": "avynchius",
@@ -1104,6 +1104,12 @@
   {
    "username": "SrTrollFace248",
    "roblox_id": 3973211942,
+   "status": "Ally",
+   "clan": "BP"
+  },
+  {
+   "username": "szemteIlen",
+   "roblox_id": 1534146802,
    "status": "Ally",
    "clan": "BP"
   },
