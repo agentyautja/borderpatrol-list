@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-11-29T00:32:24Z",
- "count": 287,
+ "updated": "2026-11-29T01:21:26Z",
+ "count": 288,
  "players": [
   {
    "username": "avynchius",
@@ -1002,6 +1002,12 @@
   {
    "username": "patatesiz_cips",
    "roblox_id": 4337012704,
+   "status": "Ally",
+   "clan": "BP"
+  },
+  {
+   "username": "permadark",
+   "roblox_id": 4076595932,
    "status": "Ally",
    "clan": "BP"
   },
