@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-11-29T01:25:27Z",
- "count": 289,
+ "updated": "2026-11-30T12:52:04Z",
+ "count": 291,
  "players": [
   {
    "username": "avynchius",
@@ -32,6 +32,12 @@
    "roblox_id": 433561734,
    "status": "Enemy",
    "clan": "333"
+  },
+  {
+   "username": "Aseltrzuse",
+   "roblox_id": 2987988844,
+   "status": "Enemy",
+   "clan": "CRES"
   },
   {
    "username": "bananiskek",
@@ -90,6 +96,12 @@
   {
    "username": "jaydabean700",
    "roblox_id": 3675265,
+   "status": "Enemy",
+   "clan": "CRES"
+  },
+  {
+   "username": "Kolkop819",
+   "roblox_id": 9352651305,
    "status": "Enemy",
    "clan": "CRES"
   },
