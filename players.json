@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-01T13:41:34Z",
- "count": 295,
+ "updated": "2026-12-01T16:58:38Z",
+ "count": 294,
  "players": [
   {
    "username": "avynchius",
@@ -330,12 +330,6 @@
   {
    "username": "Den1yx",
    "roblox_id": 2706844434,
-   "status": "Enemy",
-   "clan": null
-  },
-  {
-   "username": "DistortedParallaxEta",
-   "roblox_id": 9784950749,
    "status": "Enemy",
    "clan": null
   },
