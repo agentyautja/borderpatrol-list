@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-11-30T12:55:08Z",
- "count": 293,
+ "updated": "2026-12-01T13:17:32Z",
+ "count": 294,
  "players": [
   {
    "username": "avynchius",
@@ -1710,6 +1710,12 @@
   {
    "username": "Levi_resu",
    "roblox_id": 1610114267,
+   "status": "Ally",
+   "clan": null
+  },
+  {
+   "username": "MORGENSHTERN_1990",
+   "roblox_id": 2838085309,
    "status": "Ally",
    "clan": null
   },
