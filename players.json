@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-01T17:08:41Z",
+ "updated": "2026-12-01T17:10:43Z",
  "count": 294,
  "players": [
   {
@@ -438,6 +438,12 @@
   {
    "username": "Ohio_2procenta",
    "roblox_id": 8397118521,
+   "status": "Enemy",
+   "clan": null
+  },
+  {
+   "username": "otakuchocola",
+   "roblox_id": 3927387560,
    "status": "Enemy",
    "clan": null
   },
@@ -1014,12 +1020,6 @@
   {
    "username": "NOTEROOR404",
    "roblox_id": 1791124593,
-   "status": "Ally",
-   "clan": "BP"
-  },
-  {
-   "username": "otakuchocola1",
-   "roblox_id": 11743075162,
    "status": "Ally",
    "clan": "BP"
   },
