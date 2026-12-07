@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-01T17:22:44Z",
- "count": 294,
+ "updated": "2026-12-07T19:56:18Z",
+ "count": 301,
  "players": [
   {
    "username": "avynchius",
@@ -102,6 +102,12 @@
   {
    "username": "farexii",
    "roblox_id": 3259606790,
+   "status": "Enemy",
+   "clan": "CRES"
+  },
+  {
+   "username": "gepa1245",
+   "roblox_id": 4412421155,
    "status": "Enemy",
    "clan": "CRES"
   },
@@ -334,6 +340,12 @@
    "clan": null
   },
   {
+   "username": "DevoVFX",
+   "roblox_id": 4430721488,
+   "status": "Enemy",
+   "clan": null
+  },
+  {
    "username": "Dnhdhshshsgsgsv",
    "roblox_id": 3146502196,
    "status": "Enemy",
@@ -358,6 +370,12 @@
    "clan": null
   },
   {
+   "username": "France2016Gaming",
+   "roblox_id": 179086752,
+   "status": "Enemy",
+   "clan": null
+  },
+  {
    "username": "FrezzW1N8",
    "roblox_id": 7587406113,
    "status": "Enemy",
@@ -366,6 +384,12 @@
   {
    "username": "GamerTill10",
    "roblox_id": 3364893488,
+   "status": "Enemy",
+   "clan": null
+  },
+  {
+   "username": "HeGR_Uw",
+   "roblox_id": 3374159821,
    "status": "Enemy",
    "clan": null
   },
@@ -438,6 +462,12 @@
   {
    "username": "Ohio_2procenta",
    "roblox_id": 8397118521,
+   "status": "Enemy",
+   "clan": null
+  },
+  {
+   "username": "OMARSONICGAMES",
+   "roblox_id": 2062227541,
    "status": "Enemy",
    "clan": null
   },
@@ -534,6 +564,12 @@
   {
    "username": "TerplaysAlt",
    "roblox_id": 3616001059,
+   "status": "Enemy",
+   "clan": null
+  },
+  {
+   "username": "tigron07",
+   "roblox_id": 84881956,
    "status": "Enemy",
    "clan": null
   },
@@ -952,6 +988,12 @@
    "clan": "BP"
   },
   {
+   "username": "LK24_666",
+   "roblox_id": 3024752678,
+   "status": "Ally",
+   "clan": "BP"
+  },
+  {
    "username": "LK24_999",
    "roblox_id": 3024752614,
    "status": "Ally",
@@ -1294,12 +1336,6 @@
    "clan": "BP ALLIES"
   },
   {
-   "username": "gepa1245",
-   "roblox_id": 4412421155,
-   "status": "Ally",
-   "clan": "BP ALLIES"
-  },
-  {
    "username": "Hage_Wagee",
    "roblox_id": 3200861576,
    "status": "Ally",
@@ -1308,12 +1344,6 @@
   {
    "username": "korb_loxer2",
    "roblox_id": 4026052772,
-   "status": "Ally",
-   "clan": "BP ALLIES"
-  },
-  {
-   "username": "MEGAPUDJ221",
-   "roblox_id": 4189827602,
    "status": "Ally",
    "clan": "BP ALLIES"
   },
@@ -1382,6 +1412,18 @@
    "roblox_id": 1660820390,
    "status": "Ally",
    "clan": "BP ALLIES"
+  },
+  {
+   "username": "Xcartoon_darkX",
+   "roblox_id": 2463251018,
+   "status": "Ally",
+   "clan": "BP ALLIES"
+  },
+  {
+   "username": "LOLEZSA",
+   "roblox_id": 1060231136,
+   "status": "Ally",
+   "clan": "BP ALLY"
   },
   {
    "username": "1e15675",
