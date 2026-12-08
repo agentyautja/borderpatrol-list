@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-07T20:54:25Z",
- "count": 300,
+ "updated": "2026-12-08T01:59:32Z",
+ "count": 301,
  "players": [
   {
    "username": "avynchius",
@@ -1056,6 +1056,12 @@
   {
    "username": "Mustafakafali2",
    "roblox_id": 2486418297,
+   "status": "Ally",
+   "clan": "BP"
+  },
+  {
+   "username": "NKXnoker",
+   "roblox_id": 2434182484,
    "status": "Ally",
    "clan": "BP"
   },
