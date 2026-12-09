@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-09T19:55:55Z",
- "count": 303,
+ "updated": "2026-12-09T19:57:57Z",
+ "count": 304,
  "players": [
   {
    "username": "avynchius",
@@ -336,6 +336,12 @@
   {
    "username": "CrazyFakename",
    "roblox_id": 167362245,
+   "status": "Enemy",
+   "clan": null
+  },
+  {
+   "username": "CrimsonRedPowder",
+   "roblox_id": 4715961648,
    "status": "Enemy",
    "clan": null
   },
