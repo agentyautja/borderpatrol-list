@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-09T09:11:44Z",
- "count": 300,
+ "updated": "2026-12-09T16:17:49Z",
+ "count": 301,
  "players": [
   {
    "username": "avynchius",
@@ -180,6 +180,12 @@
   {
    "username": "NobodyBeWatchingMe",
    "roblox_id": 1266847967,
+   "status": "Enemy",
+   "clan": "CRES"
+  },
+  {
+   "username": "prkour_noob",
+   "roblox_id": 9136022999,
    "status": "Enemy",
    "clan": "CRES"
   },
