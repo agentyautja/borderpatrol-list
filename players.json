@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-10T09:14:13Z",
- "count": 302,
+ "updated": "2026-12-10T22:36:36Z",
+ "count": 303,
  "players": [
   {
    "username": "avynchius",
@@ -1116,6 +1116,12 @@
   {
    "username": "Ratis_Games",
    "roblox_id": 7327898344,
+   "status": "Ally",
+   "clan": "BP"
+  },
+  {
+   "username": "RAzer3000000000",
+   "roblox_id": 1984578461,
    "status": "Ally",
    "clan": "BP"
   },
