@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-10T22:36:36Z",
- "count": 303,
+ "updated": "2026-12-11T19:28:19Z",
+ "count": 304,
  "players": [
   {
    "username": "avynchius",
@@ -198,6 +198,12 @@
   {
    "username": "redwing7226",
    "roblox_id": 1597015,
+   "status": "Enemy",
+   "clan": "CRES"
+  },
+  {
+   "username": "SandyMoonFrog",
+   "roblox_id": 10619449118,
    "status": "Enemy",
    "clan": "CRES"
   },
