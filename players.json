@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-11T20:02:20Z",
- "count": 305,
+ "updated": "2026-12-11T20:03:22Z",
+ "count": 304,
  "players": [
   {
    "username": "avynchius",
@@ -510,12 +510,6 @@
   {
    "username": "Piarxiss",
    "roblox_id": 1237536972,
-   "status": "Enemy",
-   "clan": null
-  },
-  {
-   "username": "pleyer123456789",
-   "roblox_id": 274140374,
    "status": "Enemy",
    "clan": null
   },
