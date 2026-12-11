@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-11T20:04:23Z",
- "count": 305,
+ "updated": "2026-12-11T20:12:25Z",
+ "count": 306,
  "players": [
   {
    "username": "avynchius",
@@ -436,6 +436,12 @@
    "clan": null
   },
   {
+   "username": "korb_loxer2",
+   "roblox_id": 4026052772,
+   "status": "Enemy",
+   "clan": null
+  },
+  {
    "username": "ligthing2961",
    "roblox_id": 1861763123,
    "status": "Enemy",
@@ -600,6 +606,12 @@
   {
    "username": "tigron07",
    "roblox_id": 84881956,
+   "status": "Enemy",
+   "clan": null
+  },
+  {
+   "username": "Tobi04942",
+   "roblox_id": 1997686769,
    "status": "Enemy",
    "clan": null
   },
@@ -1368,12 +1380,6 @@
   {
    "username": "Hage_Wagee",
    "roblox_id": 3200861576,
-   "status": "Ally",
-   "clan": "BP ALLIES"
-  },
-  {
-   "username": "korb_loxer2",
-   "roblox_id": 4026052772,
    "status": "Ally",
    "clan": "BP ALLIES"
   },
