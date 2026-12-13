@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-13T17:01:18Z",
- "count": 273,
+ "updated": "2026-12-13T17:04:20Z",
+ "count": 274,
  "players": [
   {
    "username": "avynchius",
@@ -30,6 +30,12 @@
   {
    "username": "perconcence",
    "roblox_id": 433561734,
+   "status": "Enemy",
+   "clan": "333"
+  },
+  {
+   "username": "XHy7QCLUCmZ1Kq7PcW1I",
+   "roblox_id": 14742312,
    "status": "Enemy",
    "clan": "333"
   },
