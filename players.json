@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-13T13:03:13Z",
- "count": 272,
+ "updated": "2026-12-13T13:25:14Z",
+ "count": 273,
  "players": [
   {
    "username": "avynchius",
@@ -260,6 +260,12 @@
    "roblox_id": 859859568,
    "status": "Enemy",
    "clan": "GOK/RKN"
+  },
+  {
+   "username": "DistortedParallaxEta",
+   "roblox_id": 9784950749,
+   "status": "Enemy",
+   "clan": "PASSIONE"
   },
   {
    "username": "0bscuranga",
