@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-13T17:04:20Z",
+ "updated": "2026-12-13T17:20:21Z",
  "count": 274,
  "players": [
   {
@@ -1042,6 +1042,12 @@
    "clan": "BP"
   },
   {
+   "username": "LOLEZSA",
+   "roblox_id": 1060231136,
+   "status": "Ally",
+   "clan": "BP"
+  },
+  {
    "username": "looooopycat",
    "roblox_id": 2023227945,
    "status": "Ally",
@@ -1454,12 +1460,6 @@
    "roblox_id": 2463251018,
    "status": "Ally",
    "clan": "BP ALLIES"
-  },
-  {
-   "username": "LOLEZSA",
-   "roblox_id": 1060231136,
-   "status": "Ally",
-   "clan": "BP ALLY"
   },
   {
    "username": "yigiab",
