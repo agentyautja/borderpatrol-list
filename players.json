@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-13T18:35:23Z",
- "count": 275,
+ "updated": "2026-12-14T19:10:33Z",
+ "count": 276,
  "players": [
   {
    "username": "avynchius",
@@ -858,6 +858,12 @@
   {
    "username": "ErayBeyC",
    "roblox_id": 585463796,
+   "status": "Ally",
+   "clan": "BP"
+  },
+  {
+   "username": "eternalhypeforever",
+   "roblox_id": 1851643002,
    "status": "Ally",
    "clan": "BP"
   },
