@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-14T20:57:37Z",
- "count": 277,
+ "updated": "2026-12-15T13:23:45Z",
+ "count": 278,
  "players": [
   {
    "username": "avynchius",
@@ -300,6 +300,12 @@
   {
    "username": "67mango21104",
    "roblox_id": 9390130684,
+   "status": "Enemy",
+   "clan": null
+  },
+  {
+   "username": "Aintthatfabulous",
+   "roblox_id": 7885104571,
    "status": "Enemy",
    "clan": null
   },
