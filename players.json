@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-15T14:44:48Z",
- "count": 279,
+ "updated": "2026-12-16T19:33:07Z",
+ "count": 281,
  "players": [
   {
    "username": "avynchius",
@@ -306,6 +306,12 @@
   {
    "username": "Aintthatfabulous",
    "roblox_id": 7885104571,
+   "status": "Enemy",
+   "clan": null
+  },
+  {
+   "username": "arslane1ER",
+   "roblox_id": 1240656005,
    "status": "Enemy",
    "clan": null
   },
@@ -684,6 +690,12 @@
   {
    "username": "YayoTayOo",
    "roblox_id": 3395890805,
+   "status": "Enemy",
+   "clan": null
+  },
+  {
+   "username": "yonicek",
+   "roblox_id": 437038605,
    "status": "Enemy",
    "clan": null
   },
