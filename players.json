@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-16T19:33:07Z",
+ "updated": "2026-12-16T22:03:10Z",
  "count": 281,
  "players": [
   {
@@ -630,12 +630,6 @@
   {
    "username": "TerplaysAlt",
    "roblox_id": 3616001059,
-   "status": "Enemy",
-   "clan": null
-  },
-  {
-   "username": "tigron07",
-   "roblox_id": 84881956,
    "status": "Enemy",
    "clan": null
   },
@@ -1662,6 +1656,12 @@
   {
    "username": "thekillerbase",
    "roblox_id": 303785011,
+   "status": "Ally",
+   "clan": null
+  },
+  {
+   "username": "tigron07",
+   "roblox_id": 84881956,
    "status": "Ally",
    "clan": null
   },
