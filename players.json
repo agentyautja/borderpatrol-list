@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-16T22:03:10Z",
- "count": 281,
+ "updated": "2026-12-16T22:05:11Z",
+ "count": 280,
  "players": [
   {
    "username": "avynchius",
@@ -1656,12 +1656,6 @@
   {
    "username": "thekillerbase",
    "roblox_id": 303785011,
-   "status": "Ally",
-   "clan": null
-  },
-  {
-   "username": "tigron07",
-   "roblox_id": 84881956,
    "status": "Ally",
    "clan": null
   },
