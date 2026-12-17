@@ -1,8 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-17T17:25:33Z",
+ "updated": "2026-12-17T19:34:35Z",
  "count": 284,
  "players": [
+  {
+   "username": "HanaCxts",
+   "roblox_id": 1131021251,
+   "status": "Enemy",
+   "clan": "/"
+  },
   {
    "username": "avynchius",
    "roblox_id": 1332447114,
@@ -278,12 +284,6 @@
    "roblox_id": 2821799724,
    "status": "Enemy",
    "clan": "PASSIONE BUMS"
-  },
-  {
-   "username": "HanaCxts",
-   "roblox_id": 1131021251,
-   "status": "Enemy",
-   "clan": "PEDO NIGGA ON SIGHT"
   },
   {
    "username": "0bscuranga",
