@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-17T05:57:19Z",
+ "updated": "2026-12-17T11:06:25Z",
  "count": 281,
  "players": [
   {
@@ -378,12 +378,6 @@
   {
    "username": "Den1yx",
    "roblox_id": 2706844434,
-   "status": "Enemy",
-   "clan": null
-  },
-  {
-   "username": "DevoVFX",
-   "roblox_id": 4430721488,
    "status": "Enemy",
    "clan": null
   },
@@ -852,6 +846,12 @@
   {
    "username": "Desaster_123",
    "roblox_id": 676710890,
+   "status": "Ally",
+   "clan": "BP"
+  },
+  {
+   "username": "DevoVFX",
+   "roblox_id": 4430721488,
    "status": "Ally",
    "clan": "BP"
   },
