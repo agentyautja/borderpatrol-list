@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-19T12:54:03Z",
+ "updated": "2026-12-19T12:58:04Z",
  "count": 288,
  "players": [
   {
@@ -78,12 +78,6 @@
   {
    "username": "DAmanMaN20",
    "roblox_id": 31685643,
-   "status": "Enemy",
-   "clan": "CRES"
-  },
-  {
-   "username": "DarkRalseii",
-   "roblox_id": 1442970805,
    "status": "Enemy",
    "clan": "CRES"
   },
@@ -1584,6 +1578,12 @@
   {
    "username": "CrystalCarbon",
    "roblox_id": 138370130,
+   "status": "Ally",
+   "clan": null
+  },
+  {
+   "username": "DarkRalseii",
+   "roblox_id": 1442970805,
    "status": "Ally",
    "clan": null
   },
