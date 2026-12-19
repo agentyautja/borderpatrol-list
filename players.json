@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-19T12:51:01Z",
- "count": 285,
+ "updated": "2026-12-19T12:53:02Z",
+ "count": 287,
  "players": [
   {
    "username": "HanaCxts",
@@ -1648,6 +1648,12 @@
    "clan": null
   },
   {
+   "username": "Naruto2270755",
+   "roblox_id": 3103450004,
+   "status": "Ally",
+   "clan": null
+  },
+  {
    "username": "NustHup",
    "roblox_id": 1004235029,
    "status": "Ally",
@@ -1668,6 +1674,12 @@
   {
    "username": "ShotzMozzy",
    "roblox_id": 1669660323,
+   "status": "Ally",
+   "clan": null
+  },
+  {
+   "username": "smoke728263782",
+   "roblox_id": 2813273273,
    "status": "Ally",
    "clan": null
   },
