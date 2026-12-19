@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-19T13:07:09Z",
- "count": 290,
+ "updated": "2026-12-19T13:23:11Z",
+ "count": 289,
  "players": [
   {
    "username": "HanaCxts",
@@ -796,6 +796,12 @@
    "clan": "BP"
   },
   {
+   "username": "bonbanchupi5",
+   "roblox_id": 5028322411,
+   "status": "Ally",
+   "clan": "BP"
+  },
+  {
    "username": "brawlstarsbabapri",
    "roblox_id": 1342234256,
    "status": "Ally",
@@ -1126,8 +1132,20 @@
    "clan": "BP"
   },
   {
+   "username": "NKXGalaxyy",
+   "roblox_id": 3226177555,
+   "status": "Ally",
+   "clan": "BP"
+  },
+  {
    "username": "NKXnoker",
    "roblox_id": 2434182484,
+   "status": "Ally",
+   "clan": "BP"
+  },
+  {
+   "username": "NKXSLicK",
+   "roblox_id": 1412059832,
    "status": "Ally",
    "clan": "BP"
   },
@@ -1390,12 +1408,6 @@
    "clan": "BP ALLIES"
   },
   {
-   "username": "bonbanchupi5",
-   "roblox_id": 5028322411,
-   "status": "Ally",
-   "clan": "BP ALLIES"
-  },
-  {
    "username": "DDnll14",
    "roblox_id": 1435849267,
    "status": "Ally",
@@ -1478,24 +1490,6 @@
    "roblox_id": 2463251018,
    "status": "Ally",
    "clan": "BP ALLIES"
-  },
-  {
-   "username": "yigiab",
-   "roblox_id": 2525845274,
-   "status": "Ally",
-   "clan": "PASSIONE"
-  },
-  {
-   "username": "NKXGalaxyy",
-   "roblox_id": 3226177555,
-   "status": "Ally",
-   "clan": "RUEN"
-  },
-  {
-   "username": "NKXSLicK",
-   "roblox_id": 1412059832,
-   "status": "Ally",
-   "clan": "RUEN"
   },
   {
    "username": "114DingZhen",
