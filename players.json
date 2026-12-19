@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-19T12:58:04Z",
- "count": 288,
+ "updated": "2026-12-19T12:59:06Z",
+ "count": 289,
  "players": [
   {
    "username": "HanaCxts",
@@ -1728,6 +1728,12 @@
   {
    "username": "xYavuzmertx",
    "roblox_id": 1127317716,
+   "status": "Ally",
+   "clan": null
+  },
+  {
+   "username": "zymlj95",
+   "roblox_id": 1997750547,
    "status": "Ally",
    "clan": null
   }
