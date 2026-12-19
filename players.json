@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-19T13:06:08Z",
+ "updated": "2026-12-19T13:07:09Z",
  "count": 290,
  "players": [
   {
@@ -138,12 +138,6 @@
   {
    "username": "maksimuki103984",
    "roblox_id": 2608700974,
-   "status": "Enemy",
-   "clan": "CRES"
-  },
-  {
-   "username": "MenyQRlegend990",
-   "roblox_id": 2781187588,
    "status": "Enemy",
    "clan": "CRES"
   },
@@ -1650,6 +1644,12 @@
   {
    "username": "menarbm",
    "roblox_id": 7076218264,
+   "status": "Ally",
+   "clan": null
+  },
+  {
+   "username": "MenyQRlegend990",
+   "roblox_id": 2781187588,
    "status": "Ally",
    "clan": null
   },
