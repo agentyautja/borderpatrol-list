@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-19T13:23:11Z",
+ "updated": "2026-12-19T20:20:14Z",
  "count": 289,
  "players": [
   {
@@ -1336,12 +1336,6 @@
    "clan": "BP"
   },
   {
-   "username": "vvqmxx",
-   "roblox_id": 1929750270,
-   "status": "Ally",
-   "clan": "BP"
-  },
-  {
    "username": "WarCryme",
    "roblox_id": 2216481107,
    "status": "Ally",
@@ -1716,6 +1710,12 @@
   {
    "username": "VRDERRYD",
    "roblox_id": 1003989881,
+   "status": "Ally",
+   "clan": null
+  },
+  {
+   "username": "vvqmxx",
+   "roblox_id": 1929750270,
    "status": "Ally",
    "clan": null
   },
