@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-21T14:43:46Z",
- "count": 288,
+ "updated": "2026-12-22T09:49:38Z",
+ "count": 289,
  "players": [
   {
    "username": "HanaCxts",
@@ -44,6 +44,12 @@
    "roblox_id": 14742312,
    "status": "Enemy",
    "clan": "333"
+  },
+  {
+   "username": "AgentKabaa",
+   "roblox_id": 2711543195,
+   "status": "Enemy",
+   "clan": "AVR"
   },
   {
    "username": "AlexWertas",
