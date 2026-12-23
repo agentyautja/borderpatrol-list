@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-22T20:06:00Z",
- "count": 292,
+ "updated": "2026-12-23T05:41:05Z",
+ "count": 293,
  "players": [
   {
    "username": "HanaCxts",
@@ -240,6 +240,12 @@
   {
    "username": "DistortedParallaxEta",
    "roblox_id": 9784950749,
+   "status": "Enemy",
+   "clan": "PASSIONE"
+  },
+  {
+   "username": "iamveryrich66",
+   "roblox_id": 4566763933,
    "status": "Enemy",
    "clan": "PASSIONE"
   },
