@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-23T05:41:05Z",
- "count": 293,
+ "updated": "2026-12-23T14:08:30Z",
+ "count": 294,
  "players": [
   {
    "username": "HanaCxts",
@@ -1502,6 +1502,12 @@
    "roblox_id": 2463251018,
    "status": "Ally",
    "clan": "BP ALLIES"
+  },
+  {
+   "username": "risb44",
+   "roblox_id": 4258596712,
+   "status": "Ally",
+   "clan": "CRES"
   },
   {
    "username": "tigron07",
