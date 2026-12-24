@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-24T01:05:37Z",
- "count": 296,
+ "updated": "2026-12-24T16:43:44Z",
+ "count": 297,
  "players": [
   {
    "username": "HanaCxts",
@@ -1692,6 +1692,12 @@
   {
    "username": "Naruto2270755",
    "roblox_id": 3103450004,
+   "status": "Ally",
+   "clan": null
+  },
+  {
+   "username": "NoobVisitor03",
+   "roblox_id": 1149773796,
    "status": "Ally",
    "clan": null
   },
