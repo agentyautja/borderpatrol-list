@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-25T12:10:56Z",
- "count": 299,
+ "updated": "2026-12-25T13:03:57Z",
+ "count": 300,
  "players": [
   {
    "username": "HanaCxts",
@@ -1710,6 +1710,12 @@
   {
    "username": "NustHup",
    "roblox_id": 1004235029,
+   "status": "Ally",
+   "clan": null
+  },
+  {
+   "username": "PinbaIl_Wizard",
+   "roblox_id": 10602891342,
    "status": "Ally",
    "clan": null
   },
