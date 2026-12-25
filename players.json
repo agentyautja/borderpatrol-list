@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-24T21:09:47Z",
+ "updated": "2026-12-25T09:38:54Z",
  "count": 298,
  "players": [
   {
@@ -1186,6 +1186,12 @@
    "clan": "BP"
   },
   {
+   "username": "NoobVisitor03",
+   "roblox_id": 1149773796,
+   "status": "Ally",
+   "clan": "BP"
+  },
+  {
    "username": "NOTEROOR404",
    "roblox_id": 1791124593,
    "status": "Ally",
@@ -1698,12 +1704,6 @@
   {
    "username": "Naruto2270755",
    "roblox_id": 3103450004,
-   "status": "Ally",
-   "clan": null
-  },
-  {
-   "username": "NoobVisitor03",
-   "roblox_id": 1149773796,
    "status": "Ally",
    "clan": null
   },
