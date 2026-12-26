@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-25T22:57:05Z",
- "count": 301,
+ "updated": "2026-12-26T16:16:12Z",
+ "count": 302,
  "players": [
   {
    "username": "HanaCxts",
@@ -1218,6 +1218,12 @@
   {
    "username": "pihogorhack",
    "roblox_id": 862469631,
+   "status": "Ally",
+   "clan": "BP"
+  },
+  {
+   "username": "pktigs",
+   "roblox_id": 165134149,
    "status": "Ally",
    "clan": "BP"
   },
