@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-26T17:25:16Z",
- "count": 303,
+ "updated": "2026-12-27T07:37:22Z",
+ "count": 304,
  "players": [
   {
    "username": "HanaCxts",
@@ -1538,6 +1538,12 @@
    "roblox_id": 2463251018,
    "status": "Ally",
    "clan": "BP ALLIES"
+  },
+  {
+   "username": "gigant123rom",
+   "roblox_id": 1893984781,
+   "status": "Ally",
+   "clan": "CRES"
   },
   {
    "username": "mahal_kita220425",
