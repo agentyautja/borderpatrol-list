@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-27T09:10:26Z",
+ "updated": "2026-12-27T19:05:30Z",
  "count": 305,
  "players": [
   {
@@ -486,6 +486,12 @@
   {
    "username": "NahFizzle",
    "roblox_id": 10125936304,
+   "status": "Enemy",
+   "clan": null
+  },
+  {
+   "username": "Naruto2270755",
+   "roblox_id": 3103450004,
    "status": "Enemy",
    "clan": null
   },
@@ -1734,12 +1740,6 @@
   {
    "username": "MORGENSHTERN_1990",
    "roblox_id": 2838085309,
-   "status": "Ally",
-   "clan": null
-  },
-  {
-   "username": "Naruto2270755",
-   "roblox_id": 3103450004,
    "status": "Ally",
    "clan": null
   },
