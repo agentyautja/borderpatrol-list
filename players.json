@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-27T19:05:30Z",
- "count": 305,
+ "updated": "2026-12-28T07:32:16Z",
+ "count": 306,
  "players": [
   {
    "username": "HanaCxts",
@@ -246,6 +246,12 @@
   {
    "username": "JavathunderLeo",
    "roblox_id": 2821799724,
+   "status": "Enemy",
+   "clan": "PASSIONE BUMS"
+  },
+  {
+   "username": "PH0NK3RF0X",
+   "roblox_id": 1413141433,
    "status": "Enemy",
    "clan": "PASSIONE BUMS"
   },
