@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-29T12:28:36Z",
- "count": 308,
+ "updated": "2026-12-29T14:31:38Z",
+ "count": 309,
  "players": [
   {
    "username": "HanaCxts",
@@ -504,6 +504,12 @@
   {
    "username": "Ninjaisking8alt",
    "roblox_id": 4166644388,
+   "status": "Enemy",
+   "clan": null
+  },
+  {
+   "username": "nubby1290",
+   "roblox_id": 1468679443,
    "status": "Enemy",
    "clan": null
   },
