@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-29T19:41:42Z",
+ "updated": "2026-12-29T21:44:44Z",
  "count": 308,
  "players": [
   {
@@ -540,6 +540,12 @@
   {
    "username": "Piarxiss",
    "roblox_id": 1237536972,
+   "status": "Enemy",
+   "clan": null
+  },
+  {
+   "username": "PinbaIl_Wizard",
+   "roblox_id": 10602891342,
    "status": "Enemy",
    "clan": null
   },
@@ -1770,12 +1776,6 @@
   {
    "username": "NustHup",
    "roblox_id": 1004235029,
-   "status": "Ally",
-   "clan": null
-  },
-  {
-   "username": "PinbaIl_Wizard",
-   "roblox_id": 10602891342,
    "status": "Ally",
    "clan": null
   },
