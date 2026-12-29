@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-29T09:13:33Z",
+ "updated": "2026-12-29T12:28:36Z",
  "count": 308,
  "players": [
   {
@@ -1156,6 +1156,12 @@
    "clan": "BP"
   },
   {
+   "username": "mahal_kita220425",
+   "roblox_id": 8693525182,
+   "status": "Ally",
+   "clan": "BP"
+  },
+  {
    "username": "MarcuMatei2006",
    "roblox_id": 112332769,
    "status": "Ally",
@@ -1566,12 +1572,6 @@
   {
    "username": "kv1nsiA",
    "roblox_id": 1736219775,
-   "status": "Ally",
-   "clan": "CRES"
-  },
-  {
-   "username": "mahal_kita220425",
-   "roblox_id": 8693525182,
    "status": "Ally",
    "clan": "CRES"
   },
