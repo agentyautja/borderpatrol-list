@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-29T21:49:45Z",
- "count": 309,
+ "updated": "2026-12-30T23:00:59Z",
+ "count": 310,
  "players": [
   {
    "username": "HanaCxts",
@@ -558,6 +558,12 @@
   {
    "username": "PotatoChips_12333",
    "roblox_id": 11768226942,
+   "status": "Enemy",
+   "clan": null
+  },
+  {
+   "username": "pr0bablythat",
+   "roblox_id": 2460281693,
    "status": "Enemy",
    "clan": null
   },
