@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-30T23:03:01Z",
- "count": 311,
+ "updated": "2026-12-31T10:16:13Z",
+ "count": 312,
  "players": [
   {
    "username": "HanaCxts",
@@ -450,6 +450,12 @@
   {
    "username": "JukesAngels",
    "roblox_id": 1328704315,
+   "status": "Enemy",
+   "clan": null
+  },
+  {
+   "username": "jusUpward",
+   "roblox_id": 1434850220,
    "status": "Enemy",
    "clan": null
   },
