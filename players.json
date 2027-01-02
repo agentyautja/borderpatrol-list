@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2027-01-02T00:31:37Z",
- "count": 316,
+ "updated": "2027-01-02T00:32:39Z",
+ "count": 317,
  "players": [
   {
    "username": "HanaCxts",
@@ -576,6 +576,12 @@
   {
    "username": "pleyer1234567890",
    "roblox_id": 240952879,
+   "status": "Enemy",
+   "clan": null
+  },
+  {
+   "username": "Polarizgud",
+   "roblox_id": 10435362515,
    "status": "Enemy",
    "clan": null
   },
